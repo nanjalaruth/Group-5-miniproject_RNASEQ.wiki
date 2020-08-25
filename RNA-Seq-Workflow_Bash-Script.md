@@ -72,14 +72,14 @@ multiqc Trim_galore -o Trim_galore
 ### Step 3. Read Mapping
 
 #### Description
-Reads can either be mapped to the reference if you have a reference genome or transcriptome. If there is no reference sequence, assembly should be done. `Hisat2` was used for alignment and `Kallisto` for Pseudoalignment.
+Reads can either be mapped to the reference if you have a reference genome or transcriptome. If there is no reference sequence, assembly should be done. `Hisat2` was used for alignment and `Kallisto` for Pseudoalignment. For the alignment step, the gene counts are summarized by Subreads `featureCounts`. For pseudoalignment, counts have already been generated thus there is no need to regenerate them.
 
 #### Classical alignment based
 
 ##### Installation
 ```bash
 conda install -c bioconda hisat2 --yes
-
+conda install -c bioconda subread --yes
 ```
 ##### Command
 
@@ -133,13 +133,13 @@ featureCounts -T $threads -a hisat2/Homo_sapiens.GRCh38.100.gtf \
 # -o > the output directory
 #then lastly the input files
 
+#Generating analysis report with multiQC
+multiqc hisat2 -o multiQCreports
 ```
 ##### Output
-
 ```bash
 
 ```
-
 #### Pseudo alignment approach
 
 ##### Installation
