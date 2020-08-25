@@ -12,18 +12,18 @@ The pipeline for this mini-project include:
 - `Kallisto` for pseudoalignment
 - `MultiQC` to collect the statistics
 
-<img src="https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png" width="48">
-
+<img src="https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png" width="100">
 
 -  Statistical analysis in R using `DESEQ`
 
 -  Converting the pipeline to R Markdown
-![Markdown](https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=1)
+<img src="https://https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=1" width="100">
 
 -  Converting the pipeline to Snakemake/Nextflow languages
-![Snakemake](https://divingintogeneticsandgenomics.rbind.io/img/headers/snakemake.png)
 
-![Nextflow](https://nextflow-io.github.io/nf-hack18/assets/nextflow_logo.png)
+<img src="https://divingintogeneticsandgenomics.rbind.io/img/headers/snakemake.png" width="48"
+
+<img src="https://nextflow-io.github.io/nf-hack18/assets/nextflow_logo.png" width="48"
 
 ## Getting Setup
 
