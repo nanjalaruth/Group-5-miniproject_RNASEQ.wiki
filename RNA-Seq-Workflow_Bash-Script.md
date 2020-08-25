@@ -29,7 +29,37 @@ multiqc QC_Reports -o  QC_Reports
 ```
 #### Output
 ```bash
-
+├── multiqc_data
+│   ├── multiqc_data.json
+│   ├── multiqc_fastqc.txt
+│   ├── multiqc_general_stats.txt
+│   ├── multiqc.log
+│   └── multiqc_sources.txt
+├── multiqc_report.html
+├── sample37_R1_fastqc.html
+├── sample37_R1_fastqc.zip
+├── sample37_R2_fastqc.html
+├── sample37_R2_fastqc.zip
+├── sample38_R1_fastqc.html
+├── sample38_R1_fastqc.zip
+├── sample38_R2_fastqc.html
+├── sample38_R2_fastqc.zip
+├── sample39_R1_fastqc.html
+├── sample39_R1_fastqc.zip
+├── sample39_R2_fastqc.html
+├── sample39_R2_fastqc.zip
+├── sample40_R1_fastqc.html
+├── sample40_R1_fastqc.zip
+├── sample40_R2_fastqc.html
+├── sample40_R2_fastqc.zip
+├── sample41_R1_fastqc.html
+├── sample41_R1_fastqc.zip
+├── sample41_R2_fastqc.html
+├── sample41_R2_fastqc.zip
+├── sample42_R1_fastqc.html
+├── sample42_R1_fastqc.zip
+├── sample42_R2_fastqc.html
+└── sample42_R2_fastqc.zip
 ```
 ----------------------------------------------------------------------------------------------
 
@@ -64,7 +94,62 @@ multiqc Trim_galore -o Trim_galore
 ```
 #### Output
 ```bash
-
+├── multiqc_data
+│   ├── multiqc_cutadapt.txt
+│   ├── multiqc_data.json
+│   ├── multiqc_fastqc.txt
+│   ├── multiqc_general_stats.txt
+│   ├── multiqc.log
+│   └── multiqc_sources.txt
+├── multiqc_report.html
+├── sample37_R1.fastq.gz_trimming_report.txt
+├── sample37_R1_val_1_fastqc.html
+├── sample37_R1_val_1_fastqc.zip
+├── sample37_R1_val_1.fq.gz
+├── sample37_R2.fastq.gz_trimming_report.txt
+├── sample37_R2_val_2_fastqc.html
+├── sample37_R2_val_2_fastqc.zip
+├── sample37_R2_val_2.fq.gz
+├── sample38_R1.fastq.gz_trimming_report.txt
+├── sample38_R1_val_1_fastqc.html
+├── sample38_R1_val_1_fastqc.zip
+├── sample38_R1_val_1.fq.gz
+├── sample38_R2.fastq.gz_trimming_report.txt
+├── sample38_R2_val_2_fastqc.html
+├── sample38_R2_val_2_fastqc.zip
+├── sample38_R2_val_2.fq.gz
+├── sample39_R1.fastq.gz_trimming_report.txt
+├── sample39_R1_val_1_fastqc.html
+├── sample39_R1_val_1_fastqc.zip
+├── sample39_R1_val_1.fq.gz
+├── sample39_R2.fastq.gz_trimming_report.txt
+├── sample39_R2_val_2_fastqc.html
+├── sample39_R2_val_2_fastqc.zip
+├── sample39_R2_val_2.fq.gz
+├── sample40_R1.fastq.gz_trimming_report.txt
+├── sample40_R1_val_1_fastqc.html
+├── sample40_R1_val_1_fastqc.zip
+├── sample40_R1_val_1.fq.gz
+├── sample40_R2.fastq.gz_trimming_report.txt
+├── sample40_R2_val_2_fastqc.html
+├── sample40_R2_val_2_fastqc.zip
+├── sample40_R2_val_2.fq.gz
+├── sample41_R1.fastq.gz_trimming_report.txt
+├── sample41_R1_val_1_fastqc.html
+├── sample41_R1_val_1_fastqc.zip
+├── sample41_R1_val_1.fq.gz
+├── sample41_R2.fastq.gz_trimming_report.txt
+├── sample41_R2_val_2_fastqc.html
+├── sample41_R2_val_2_fastqc.zip
+├── sample41_R2_val_2.fq.gz
+├── sample42_R1.fastq.gz_trimming_report.txt
+├── sample42_R1_val_1_fastqc.html
+├── sample42_R1_val_1_fastqc.zip
+├── sample42_R1_val_1.fq.gz
+├── sample42_R2.fastq.gz_trimming_report.txt
+├── sample42_R2_val_2_fastqc.html
+├── sample42_R2_val_2_fastqc.zip
+└── sample42_R2_val_2.fq.gz
 ```
 
 --------------------------------------------------------------------------------------------------------------
@@ -138,7 +223,36 @@ multiqc hisat2 -o multiQCreports
 ```
 ##### Output
 ```bash
-
+├── hisat2_counts.txt
+├── hisat2_counts.txt.summary
+├── Homo_sapiens.GRCh38v3_hisat2.idx.1.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.2.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.3.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.4.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.5.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.6.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.7.ht2
+├── Homo_sapiens.GRCh38v3_hisat2.idx.8.ht2
+├── makeidx.done
+├── multiqc_data
+│   ├── multiqc_data.json
+│   ├── multiqc_featureCounts.txt
+│   ├── multiqc_general_stats.txt
+│   ├── multiqc.log
+│   └── multiqc_sources.txt
+├── multiqc_report.html
+├── sample37_hisat2_sorted.bam
+├── sample37_hisat2_sorted.bam.bai
+├── sample38_hisat2_sorted.bam
+├── sample38_hisat2_sorted.bam.bai
+├── sample39_hisat2_sorted.bam
+├── sample39_hisat2_sorted.bam.bai
+├── sample40_hisat2_sorted.bam
+├── sample40_hisat2_sorted.bam.bai
+├── sample41_hisat2_sorted.bam
+├── sample41_hisat2_sorted.bam.bai
+├── sample42_hisat2_sorted.bam
+└── sample42_hisat2_sorted.bam.bai
 ```
 #### Pseudo alignment approach
 
@@ -176,7 +290,31 @@ done
 ```
 ##### Output
 ```bash
-
+├── kallisto_index
+├── sample37
+│   ├── abundance.h5
+│   ├── abundance.tsv
+│   └── run_info.json
+├── sample38
+│   ├── abundance.h5
+│   ├── abundance.tsv
+│   └── run_info.json
+├── sample39
+│   ├── abundance.h5
+│   ├── abundance.tsv
+│   └── run_info.json
+├── sample40
+│   ├── abundance.h5
+│   ├── abundance.tsv
+│   └── run_info.json
+├── sample41
+│   ├── abundance.h5
+│   ├── abundance.tsv
+│   └── run_info.json
+└── sample42
+    ├── abundance.h5
+    ├── abundance.tsv
+    └── run_info.json
 ```
 
 ```bash
