@@ -1,4 +1,4 @@
-#Welcome to the Group-5-miniproject_RNASEQ wiki!
+# Welcome to the Group-5-miniproject_RNASEQ wiki!
 
 As part of the EANBIT Virtual Residential Training 2020, this group will be working on a mini-project towards an RNA-Seq data processing and gene expression analysis workflow. 
 
