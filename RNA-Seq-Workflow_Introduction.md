@@ -11,10 +11,14 @@ The pipeline for this mini-project include:
 - `HISAT2` for alignment and Subread’s `featureCounts` for count generation
 - `Kallisto` for pseudoalignment
 - `MultiQC` to collect the statistics
+
 ![RNAseq Workflow](https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png)
+
 -  Statistical analysis in R using `DESEQ`
+
 -  Converting the pipeline to R Markdown
 ![Markdown](https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=1)
+
 -  Converting the pipeline to Snakemake/Nextflow languages
 ![Snakemake](https://divingintogeneticsandgenomics.rbind.io/img/headers/snakemake.png)
 
