@@ -6,14 +6,14 @@
 
 "FastQC aims to provide a way to do quality control checks on sequence data. Within the `fastq` file is quality information that refers to the accuracy of each base call. This helps to determine any irregularies or features that make affect your results such as adapter contamination
 
-```bash
-#Installation
+#### Installation
 
+```bash
 conda install -c bioconda fastqc --yes
 conda install -c bioconda multiqc --yes
-
-#Command
-
+```
+#### Command
+```bash
 echo -e "\n Data Preprocessing... \n"
 
 mkdir -p QC_Reports  #create directory for the fastqc output
@@ -26,8 +26,9 @@ done
 
 #Aggregate FastQC results using 'MultiQC'
 multiqc QC_Reports -o  QC_Reports 
-
-#Output
+```
+#### Output
+```bash
 
 ```
 ----------------------------------------------------------------------------------------------
@@ -40,14 +41,12 @@ multiqc QC_Reports -o  QC_Reports
 `Trim Galore` is a wrapper script to automate quality and adapter trimming as well as quality control.After analyzing the quality of the data, the next step is to remove sequences that do not meet quality standards. Trim_galore combines **Cutadapt** (<http://cutadapt.readthedocs.io/en/stable/guide.html>) and **FastQC** to remove low quality sequences while performing quality analysis to see the effect of filtering.
 The 2 most import parameters to select are: minimum Phred score and minimum sequencing length. A good estimate is typically a Phred score of 20 (99% confidence) and a minimum of 50-70% of the sequence length.
 
+#### Installation
 ```bash
-
-# Installation
-
 conda install -c bioconda trim-galore --yes
-
-# Command
-
+```
+#### Command
+```bash
 mkdir -p Trim_galore
 
 for sample in `cat sample_id.txt`
@@ -62,9 +61,9 @@ done
 
 #Quality Check the trimmed Reads with 'Multiqc'
 multiqc Trim_galore -o Trim_galore
-
-
-#Output
+```
+#### Output
+```bash
 
 ```
 
@@ -135,7 +134,7 @@ featureCounts -T $threads -a hisat2/Homo_sapiens.GRCh38.100.gtf \
 #then lastly the input files
 
 ```
-#####Output
+##### Output
 
 ```bash
 
