@@ -140,7 +140,7 @@ featureCounts -T $threads -a hisat2/Homo_sapiens.GRCh38.100.gtf \
 
 ```
 
-##### Pseudo alignment approach
+#### Pseudo alignment approach
 
 ##### Installation
 ```bash
