@@ -5,17 +5,20 @@ RNA seq is widely used for gene expression studies to quantify the RNA in a samp
 
 ## Pipeline
 The pipeline for this mini-project include:
+
 - `FastQC` for quality check
 - `Trimmomatic` for adaptor removal and trimming
 - `HISAT2` for alignment and Subread’s `featureCounts` for count generation
 - `Kallisto` for pseudoalignment
 - `MultiQC` to collect the statistics
 
-<img src="https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png" width="300">
+<img src="https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png" width="400">
 
 -  Statistical analysis in R using `DESEQ`
 -  Converting the pipeline to R Markdown
 -  Converting the pipeline to Snakemake/Nextflow languages
+
+--------------------------------------------------------------------------------------------------------------------
 
 ## Getting Setup
 
@@ -41,7 +44,7 @@ git clone https://github.com/nanjalaruth/Group-5-miniproject_RNASEQ.git
 mkdir -p Rawdata Results Scripts README.md
 ```
 
-### C. Download Data files(If you would like to use these dataset)
+### C. Download Data files (In case you want to use these dataset)
 ```bash
 cd Rawdata/
 #nano sample_id.txt and then add a list of the sample names:
