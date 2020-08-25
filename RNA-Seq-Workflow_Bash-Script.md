@@ -1,0 +1,2 @@
+## Workflow
+![RNAseq Workflow](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.redbubble.com%2Fi%2Fphotographic-print%2Frmarkdown-hex-logo-by-RStudio-Inc%2F31172004.6Q0TX&psig=AOvVaw1-n3fQrOp9a-FOXXSNoEmN&ust=1598439259931000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPDao7eYtusCFQAAAAAdAAAAABAD)
