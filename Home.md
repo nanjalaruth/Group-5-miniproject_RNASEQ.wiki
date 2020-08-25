@@ -33,11 +33,13 @@ If the command cannot be found, you can add Anaconda bin to the path using:
     ` export PATH=~/miniconda3/bin:$PATH`
 
 #### B. Setting up the folder Structure
-# Clone this repository with folder structure into the current working folder
-``git clone https://github.com/nanjalaruth/Group-5-miniproject_RNASEQ.git
-``mkdir -p Rawdata Results Scripts README.md
+Clone this repository with folder structure into the current working folder
+```bash
+git clone https://github.com/nanjalaruth/Group-5-miniproject_RNASEQ.git
+mkdir -p Rawdata Results Scripts README.md
+```
 
-#### C. Download Data files
+#### C. Download Data files(If you would like to use these dataset)
 ```bash
 cd Rawdata/
 #nano sample_id.txt and then add a list of the sample names:
@@ -61,9 +63,8 @@ wget -c http://h3data.cbio.uct.ac.za/assessments/RNASeq/practice/practice.datase
 
 #### D. Download the annotation file, reference genome and transcriptome.
 ```bash
-
 # Download the human annotation file
-wget -c ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz -O hisat2/Homo_sapiens.GRCh38.100.gtf.gz
+wget -P ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz -O hisat2/Homo_sapiens.GRCh38.100.gtf.gz
 gunzip  hisat2/Homo_sapiens.GRCh38.100.gtf.gz 
 
 # Download the human reference genome
