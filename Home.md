@@ -15,9 +15,9 @@ The pipeline for this mini-project include:
 -  Converting the pipeline to R Markdown
 -  Converting the pipeline to Snakemake/Nextflow languages
 
-### Getting Setup
+## Getting Setup
 
-#### A. Installing Miniconda (if needed)
+### A. Installing Miniconda (if needed)
 
 1. [Download Miniconda](https://www.anaconda.com/download/) for your specific OS to your home directory
     - Linux: `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
@@ -32,14 +32,14 @@ The pipeline for this mini-project include:
 If the command cannot be found, you can add Anaconda bin to the path using:
     ` export PATH=~/miniconda3/bin:$PATH`
 
-#### B. Setting up the folder Structure
+### B. Setting up the folder Structure
 Clone this repository with folder structure into the current working folder
 ```bash
 git clone https://github.com/nanjalaruth/Group-5-miniproject_RNASEQ.git
 mkdir -p Rawdata Results Scripts README.md
 ```
 
-#### C. Download Data files(If you would like to use these dataset)
+### C. Download Data files(If you would like to use these dataset)
 ```bash
 cd Rawdata/
 #nano sample_id.txt and then add a list of the sample names:
@@ -61,7 +61,7 @@ wget -c http://h3data.cbio.uct.ac.za/assessments/RNASeq/practice/practice.datase
 
 ```
 
-#### D. Download the annotation file, reference genome and transcriptome.
+### D. Download the annotation file, reference genome and transcriptome.
 ```bash
 # Download the human annotation file
 wget -P ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz -O hisat2/Homo_sapiens.GRCh38.100.gtf.gz
