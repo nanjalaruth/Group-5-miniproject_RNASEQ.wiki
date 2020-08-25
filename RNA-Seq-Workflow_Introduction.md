@@ -60,20 +60,4 @@ done
 
 #download the metadata file
 wget -c http://h3data.cbio.uct.ac.za/assessments/RNASeq/practice/practice.dataset.metadata.tsv
-
-```
-
-### D. Download the annotation file, reference genome and transcriptome.
-```bash
-# Download the human annotation file
-wget -P ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz -O hisat2/Homo_sapiens.GRCh38.100.gtf.gz
-gunzip  hisat2/Homo_sapiens.GRCh38.100.gtf.gz 
-
-# Download the human reference genome
-wget -c ftp://ftp.ensembl.org/pub/release-100/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz -O hisat2/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
-gunzip  hisat2/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz 
-
-# Download the human transcriptome reference
-wget -c ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_34/gencode.v34.transcripts.fa.gz -O Kallisto/gencode.v34.transcripts.fa.gz
-
 ```
