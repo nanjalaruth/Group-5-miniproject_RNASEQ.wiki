@@ -16,7 +16,7 @@ The pipeline for this mini-project include:
 -  Statistical analysis in R using `DESEQ`
 
 -  Converting the pipeline to R Markdown
-<img src="https://https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=" width="250"/>
+![](https://bookdown.org/yihui/rmarkdown/images/hex-rmarkdown.png)
 
 -  Converting the pipeline to Snakemake/Nextflow languages
 
