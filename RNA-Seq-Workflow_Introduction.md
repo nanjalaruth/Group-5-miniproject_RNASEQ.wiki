@@ -12,7 +12,7 @@ The pipeline for this mini-project include:
 - `Kallisto` for pseudoalignment
 - `MultiQC` to collect the statistics
 
-![RNAseq Workflow](https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png)
+#### ![RNAseq Workflow](https://hbctraining.github.io/Intro-to-rnaseq-hpc-orchestra/img/RNAseqWorkflow.png)
 
 -  Statistical analysis in R using `DESEQ`
 
