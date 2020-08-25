@@ -1,4 +1,3 @@
-Welcome to the Group-5-miniproject_RNASEQ wiki!
 # RNA-Seq data processing and gene expression  analysis workflow
 
 ## Background
@@ -17,7 +16,7 @@ The pipeline for this mini-project include:
 -  Statistical analysis in R using `DESEQ`
 
 -  Converting the pipeline to R Markdown
-<img src="https://https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=1" width="500">
+[[ https://https://i0.wp.com/jessecambon.github.io/images/hex-rmarkdown.png?w=200&ssl=1 \| height=500px]]
 
 -  Converting the pipeline to Snakemake/Nextflow languages
 
