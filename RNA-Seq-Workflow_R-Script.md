@@ -1,11 +1,5 @@
 ## Workflow
 
-### title: 'Group 5 RNASeq Mini Project: Differential Expression Analysis'
-### author: "EANBiT RT Group 5"
-### date: "8/19/2020"
-### output: pdf_document
-
-
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
